@@ -9,3 +9,9 @@ Cargo.lock
 params
 *.swp
 *.swo
+
+.rustup/
+.claude/settings.local.json
+CLAUDE.md
+devbox.json
+devbox.lock
